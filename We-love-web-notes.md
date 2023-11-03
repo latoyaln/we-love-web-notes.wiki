@@ -1,5 +1,6 @@
-## Toegankelijkheid aantekingen 19-9
+## Tim Borst 6-10
 
+Tim Borst kwam ons vertellen over zijn weg naar waar hij nu is. Hij werkt momenteel als freelancer. Hij begon met een CMD diploma en is vanuit hier gaan freelancen. Na een tijdje begon hij een agency samen met iemand. Zij werkte samen in een kantoortje in Amsterdam. Dit is enorm uitgegroeid maar uiteindelijk verloor hij een beetje zichzelf in al het harde werk en heeft het veel problemen voor hem opgeleverd mentaal. Hierdoor besloot hij weer te gaan freelancen waar hij momenteel erg blij mee is. Hij gaf aan dat hij is gekomen waar hij is door vooral te bluffen en ja te zeggen.
 
 ## Ischa Gast 20-10
 
