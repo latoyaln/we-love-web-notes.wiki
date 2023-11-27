@@ -8,6 +8,8 @@ Ik wilde graag werken aan mijn aanwezigheid en inzet. Ik heb hier de afgelopen s
 https://github.com/latoyaln/look-and-feel-custom-properties/blob/main/style.css
 
 Notities genomen tijdens We <3 Web
+
+
 ![We<3 webs notes.pdf](https://github.com/latoyaln/we-love-web-notes/files/13473292/We.3.webs.notes.pdf)
 
 
