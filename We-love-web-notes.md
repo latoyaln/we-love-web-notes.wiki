@@ -32,6 +32,15 @@ Dingen die ze altijd probeert toe te passen zijn:
 
 - Sematische code behouden.
 
+## Justus Sturkenboom 15-3-2024
 
+Op vrijdag 15 maart heeft Justus een We <3 Web gehouden over digital gardening. Hij vertelde eerst over zijn eigen weg in de digitale wereld. Zijn doel naar ons was om te beginnen met digital gardening. Hij gaf hiervoor 6 patronen voor een succesvolle digitale tuin.
+
+1. Topografie boven tijdlijnen
+2. Continue Groeien
+3. Imperfectie en publiek leren
+4. Speels, persoonlijk en experimenteel zijn
+5. Grote diverse inhoud toevoegen
+6. Onafhankelijk eigenaarschap
 
 
