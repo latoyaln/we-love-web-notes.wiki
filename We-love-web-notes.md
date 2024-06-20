@@ -43,4 +43,7 @@ Op vrijdag 15 maart heeft Justus een We <3 Web gehouden over digital gardening. 
 5. Grote diverse inhoud toevoegen
 6. Onafhankelijk eigenaarschap
 
+## Sanne Swagerman 24-5-2024
+
+Op vrijdag 19 januari kwam Sanne Swagerman vertellen over haar ervaringen in het werkveld. Sanne kwam vertellen over hoe je een goede baan kan krijgen binnen het veld
 
