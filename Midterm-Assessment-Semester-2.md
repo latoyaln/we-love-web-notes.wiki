@@ -4,3 +4,7 @@ Mijn Midterm Feedback
 Je kunt ook vragen stellen in Discord. Daar zitten ook tweedejaars studenten en ex-FDNDers die je  kunnen helpen. 
 
 Ga onderzoeken hoe je moderne CSS technieken, zoals nesting, wel kan gebruiken en tegelijk ervoor kan zorgen dat oude browsers de website ook goed laten zien. " 
+
+Ik wil graag aan deze feedback werken door mij meer te richten aan de school taak en mijn zelfstudies te richten op dingen waarmee wij op dat moment bezig zijn op school.
+
+Ook wil ik meer hulp vragen bij tweedejaars/ in teams.
