@@ -1,0 +1,15 @@
+## Websites
+
+Om op de hoogte te blijven van huidige ontwikkelingen in het vakgebied ben ik regelmatig op diverse websites. Hier bekijk ik bijvoorbeeld tutorials, lees ik artikelen maar zoek ik ook inspiratie op.
+
+### Tutorials
+
+Voor tutorials ga ik vaak naar youtube. Ook ga ik naar medium.com en soms scroll ik door de frontend weekly die regelmatig wordt upgedate met huidige nieuws.
+
+### Inspiratie
+
+Voor inspiratie zoek ik op diverse sites zo gebruik ik bijvoorbeeld:
+
+* [awwwards](awwards.com) - Hier zijn diverse genomineerde mensen die interacties hebben gemaakt/ hele sites.
+* [behance](https://www.behance.net)- Ik vind het leuk om hier te kijken voor nieuwe trends.
+* [dribbble](https://dribbble.com) - Hier zoek ik verschillende interacties op
