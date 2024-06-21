@@ -84,3 +84,23 @@ console.log(str.toUpperCase()); // Output: HELLO, WORLD!
 console.log(str.toLowerCase()); // Output: hello, world!
 
 ```
+
+**substring()**
+
+Deze methode haalt een deel van een string op, beginnend bij een bepaalde index en eindigend bij een andere index.
+
+```js
+let str = 'Hello, World!';
+console.log(str.substring(0, 5)); // Output: Hello
+```
+
+**indexOf**
+
+Deze methode geeft de index terug van de eerste keer dat een bepaalde tekst voorkomt in een string. Als de tekst niet gevonden wordt, geeft het -1 terug.
+
+```js
+let str = 'Hello, World!';
+console.log(str.indexOf('World')); // Output: 7
+console.log(str.indexOf('world')); // Output: -1 (case-sensitive)
+
+```
