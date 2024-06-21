@@ -8,7 +8,7 @@ Ik hou hier een leerlog bij van dingen die ik heb geleerd tijdens diverse lessen
 Ik ben begonnen met het leren van basic functions in javascript. 
 Een van de belangrijkste concepten in JavaScript is het gebruik van functies. Functies zijn blokken code die een specifieke taak uitvoeren en kunnen hergebruikt worden in een programma. Hier zijn enkele basisfuncties in JavaScript:
 
-** Function sum**
+**Function sum**
 
 De functie sum neemt twee getallen als argumenten en retourneert hun som. Het telt 2 getallen bij elkaar op (+)
 
@@ -24,9 +24,11 @@ console.log(result); // Output: 7
 
 sum(a, b): Deze functie voegt twee getallen samen en geeft het resultaat terug. Bijvoorbeeld, sum(3, 4) retourneert 7.
 
-** Functie multiply **
+**Functie multiply**
 
 functie multiply neemt twee getallen en inplaats van bij elkaar op tellen gaat ie vermenigvuldigen. (x)
+
+```js
 
 function multiply(a, b) {
     return a * b;
@@ -35,5 +37,7 @@ function multiply(a, b) {
 // Voorbeeld gebruik:
 let result = multiply(3, 4);
 console.log(result); // Output: 12
+
+```
 
 
