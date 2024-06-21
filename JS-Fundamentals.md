@@ -59,3 +59,28 @@ console.log(result); // Output: 6
 **Functie divide**
 
 Functie divide doet dit met delen 
+
+## Strings
+
+**.length**
+
+In JavaScript wordt str.length gebruikt om de lengte van een string te krijgen.
+
+De length eigenschap geeft de lengte van een string terug.
+
+```js
+let str = 'Hello, World!';
+console.log(str.length); // Output: 13
+
+```
+
+**toUpperCase() en toLowerCase()**
+
+Deze methodes zetten een string om naar hoofdletters of kleine letters.
+
+```js
+let str = 'Hello, World!';
+console.log(str.toUpperCase()); // Output: HELLO, WORLD!
+console.log(str.toLowerCase()); // Output: hello, world!
+
+```
