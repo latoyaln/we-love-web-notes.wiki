@@ -40,4 +40,22 @@ console.log(result); // Output: 12
 
 ```
 
+**Functie subtract**
 
+De functie subtract doet dit met (-)
+
+```js
+
+function subtract(a, b) {
+    return a - b;
+}
+
+// Voorbeeld gebruik:
+let result = subtract(10, 4);
+console.log(result); // Output: 6
+
+```
+
+**Functie divide**
+
+Functie divide doet dit met delen 
