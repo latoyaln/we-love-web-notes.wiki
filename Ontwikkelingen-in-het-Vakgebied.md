@@ -32,9 +32,15 @@ CSS5 zou het makkelijker maken om code te schrijven die je herhaaldelijk kunt ge
 **Beter voor Animaties**
 Er wordt gesproken over het verbeteren van animaties in CSS, zodat je zonder veel moeite complexere en soepelere effecten kunt maken.
 
-**Meer Controle voor Ontwikkelaars **
-
+Meer Controle voor Ontwikkelaars 
 Met CSS5 krijg je waarschijnlijk meer tools in handen om precies te bepalen hoe je website eruitziet en werkt, vooral met betrekking tot hoe de browser de pagina laadt en weergeeft.
 
 **Snellere en Toegankelijkere Websites**
 CSS5 zou kunnen helpen bij het bouwen van websites die sneller laden en beter werken op apparaten met langzame internetverbindingen of oudere hardware.
+
+Naast Smashing Magazine heb ik ook gebruik gemaakt van CSS tricks.
+CSS-Tricks is een populaire website/ blog die zich richt op alles wat met webdesign en ontwikkeling te maken heeft, vooral op het gebied van CSS. 
+
+Ik heb in augustus een artikel gelezen dat gaat over het gebruik van container queries in CSS. Dit is een nieuwe techniek waarmee je de layout van een element kunt aanpassen op basis van de grootte van het element zelf, in plaats van de grootte van het hele scherm (zoals bij media queries).
+
+In plaats van alleen te reageren op de breedte van de browser, kun je nu de stijl van een element aanpassen op basis van hoe groot dat specifieke element is. Dit maakt het makkelijker om flexibele en complexe layouts te maken die zich beter aanpassen aan verschillende inhoud en schermformaten.
