@@ -13,3 +13,9 @@ Voor inspiratie zoek ik op diverse sites zo gebruik ik bijvoorbeeld:
 * [awwwards](awwards.com) - Hier zijn diverse genomineerde mensen die interacties hebben gemaakt/ hele sites.
 * [behance](https://www.behance.net)- Ik vind het leuk om hier te kijken voor nieuwe trends.
 * [dribbble](https://dribbble.com) - Hier zoek ik verschillende interacties op
+
+## Zomer Ontwikkelingen 
+
+Ik ben deze zomer op de hoogte gebleven met de huidige ontwikkelingen doordat ik nieuws en blogs heb gelezen. Dit heb ik minimaal 1 x per week gedaan om up to date te blijven hiermee.
+
+
