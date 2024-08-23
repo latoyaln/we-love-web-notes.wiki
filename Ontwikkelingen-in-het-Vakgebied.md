@@ -16,7 +16,7 @@ Voor inspiratie zoek ik op diverse sites zo gebruik ik bijvoorbeeld:
 
 ## Zomer Ontwikkelingen 
 
-Ik ben deze zomer op de hoogte gebleven met de huidige ontwikkelingen doordat ik nieuws en blogs heb gelezen. Dit heb ik minimaal 1 x per week gedaan om up to date te blijven hiermee.
+Ik ben deze zomer op de hoogte gebleven met de huidige ontwikkelingen doordat ik nieuws en blogs heb gelezen maar ook door social media in de gaten te houden. Dit heb ik minimaal 1 x per week gedaan om up to date te blijven hiermee.
 
 Ik heb bijvoorbeeld gebruik gemaakt van Smashing Magazine. Dit is een magazine die in gaat op CSS, JS, frontend, accessibility, UX en design. Zij publiceren vaak artikelen over deze onderwerpen.
 
