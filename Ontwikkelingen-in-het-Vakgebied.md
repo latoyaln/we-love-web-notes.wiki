@@ -25,8 +25,15 @@ Smashing Magazine plaatste in eind Juni een artikel over hoe je accessibility ka
 Begin Augustus heeft Smashing Magazine een artikel geplaatst over CSS5 (‘It’s Time To Talk About “CSS5”’) In dit artikel wordt er gepraat over de toekomst van CSS en de mogelijke ontwikkeling naar een nieuwe versie die dan CSS5 komt te heten.
 
 Wat functies van CSS5 zijn:
-*Meer Flexibiliteit*
+
+**Meer Flexibiliteit**
 CSS5 zou het makkelijker maken om code te schrijven die je herhaaldelijk kunt gebruiken, wat betekent dat je websites sneller kunt bouwen en beter kunt onderhouden.
-	2.	Beter voor Animaties: Er wordt gesproken over het verbeteren van animaties in CSS, zodat je zonder veel moeite complexere en soepelere effecten kunt maken.
-	3.	Meer Controle voor Ontwikkelaars: Met CSS5 krijg je waarschijnlijk meer tools in handen om precies te bepalen hoe je website eruitziet en werkt, vooral met betrekking tot hoe de browser de pagina laadt en weergeeft.
-	4.	Snellere en Toegankelijkere Websites: CSS5 zou kunnen helpen bij het bouwen van websites die sneller laden en beter werken op apparaten met langzame internetverbindingen of oudere hardware.
+
+**Beter voor Animaties**
+Er wordt gesproken over het verbeteren van animaties in CSS, zodat je zonder veel moeite complexere en soepelere effecten kunt maken.
+
+**Meer Controle voor Ontwikkelaars **
+Met CSS5 krijg je waarschijnlijk meer tools in handen om precies te bepalen hoe je website eruitziet en werkt, vooral met betrekking tot hoe de browser de pagina laadt en weergeeft.
+
+**Snellere en Toegankelijkere Websites**
+CSS5 zou kunnen helpen bij het bouwen van websites die sneller laden en beter werken op apparaten met langzame internetverbindingen of oudere hardware.
