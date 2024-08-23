@@ -49,3 +49,7 @@ In plaats van alleen te reageren op de breedte van de browser, kun je nu de stij
 ## Nieuwsbrieven
 
 Naast de blogs heb ik mij ook aangemeld voor nieuwsbrieven. Hier krijg je wekelijks een update over de ontwikkelingen van de afgelopen week. Zo kwam er in Juli bij Javascript Weekly een update over Deno (een opensource Javascript runtime) en hoe het NodeJs kan vervangen/ een alternatief kan bieden.
+
+## Social Media
+
+Via Social Media ben ik een paar accounts zoals @CSS @smashingmag gaan volgen zodat ik dit ook zie op mijn timeline. Zo kan ik afentoe iets mee pikken maar krijg ik ook gelijk de link naar nieuwe artikelen. Ook bekijk ik tutorials op youtube om nieuwe technieken te leren.
