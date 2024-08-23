@@ -20,4 +20,4 @@ Ik ben deze zomer op de hoogte gebleven met de huidige ontwikkelingen doordat ik
 
 Ik heb bijvoorbeeld gebruik gemaakt van Smashing Magazine. Dit is een magazine die in gaat op CSS, JS, frontend, accessibility, UX en design. Zij publiceren vaak artikelen over deze onderwerpen.
 
-
+Smashing Magazine plaatste in eind Juni een artikel over hoe je accessibility kan verkopen aan stakeholders omdat zij dit vaak overzien. (‘How To Make A Strong Case For Accessibility’). Zij hebben een paar tips gegeven:
