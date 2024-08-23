@@ -33,6 +33,7 @@ CSS5 zou het makkelijker maken om code te schrijven die je herhaaldelijk kunt ge
 Er wordt gesproken over het verbeteren van animaties in CSS, zodat je zonder veel moeite complexere en soepelere effecten kunt maken.
 
 **Meer Controle voor Ontwikkelaars **
+
 Met CSS5 krijg je waarschijnlijk meer tools in handen om precies te bepalen hoe je website eruitziet en werkt, vooral met betrekking tot hoe de browser de pagina laadt en weergeeft.
 
 **Snellere en Toegankelijkere Websites**
