@@ -18,6 +18,7 @@ Voor inspiratie zoek ik op diverse sites zo gebruik ik bijvoorbeeld:
 
 Ik ben deze zomer op de hoogte gebleven met de huidige ontwikkelingen doordat ik nieuws en blogs heb gelezen maar ook door social media in de gaten te houden. Dit heb ik minimaal 1 x per week gedaan om up to date te blijven hiermee.
 
+## Blogs
 Ik heb bijvoorbeeld gebruik gemaakt van Smashing Magazine. Dit is een magazine die in gaat op CSS, JS, frontend, accessibility, UX en design. Zij publiceren vaak artikelen over deze onderwerpen.
 
 Smashing Magazine plaatste in eind Juni een artikel over hoe je accessibility kan verkopen aan stakeholders omdat zij dit vaak overzien. (‘How To Make A Strong Case For Accessibility’). Zij hebben een paar tips gegeven. 1 van deze tips was het visualiseren van accessibility. Veel mensen weten niet hoe accessibility verhouding heeft op hun/ hun target audience. Door de verschillende soorten uit te leggen zoals permanente en tijdelijke toegankelijkheid benodigdheden is hier een beter beeld voor. Het is ook goed om te melden dan 1 op de 6 mensen een disability ervaren. Dit is misschien meer dan iemand zou denken.
@@ -44,3 +45,7 @@ CSS-Tricks is een populaire website/ blog die zich richt op alles wat met webdes
 Ik heb in augustus een artikel gelezen dat gaat over het gebruik van container queries in CSS. Dit is een nieuwe techniek waarmee je de layout van een element kunt aanpassen op basis van de grootte van het element zelf, in plaats van de grootte van het hele scherm (zoals bij media queries).
 
 In plaats van alleen te reageren op de breedte van de browser, kun je nu de stijl van een element aanpassen op basis van hoe groot dat specifieke element is. Dit maakt het makkelijker om flexibele en complexe layouts te maken die zich beter aanpassen aan verschillende inhoud en schermformaten.
+
+## Nieuwsbrieven
+
+Naast de blogs heb ik mij ook aangemeld voor nieuwsbrieven. Hier krijg je wekelijks een update over de ontwikkelingen van de afgelopen week. Zo kwam er in Juli bij Javascript Weekly een update over Deno (een opensource Javascript runtime) en hoe het NodeJs kan vervangen/ een alternatief kan bieden.
